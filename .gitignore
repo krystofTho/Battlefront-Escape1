@@ -42,3 +42,8 @@ sysinfo.txt
 
 MemoryCaptures/
 Recordings/
+
+D3D12/
+MonoBleedingEdge/
+.vsconfig
+UnityPlayer.dll
